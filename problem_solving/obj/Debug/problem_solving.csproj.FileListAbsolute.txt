@@ -1,0 +1,7 @@
+C:\Users\Osama Ramadan\source\repos\problem_solving\problem_solving\bin\Debug\problem_solving.exe.config
+C:\Users\Osama Ramadan\source\repos\problem_solving\problem_solving\bin\Debug\problem_solving.exe
+C:\Users\Osama Ramadan\source\repos\problem_solving\problem_solving\bin\Debug\problem_solving.pdb
+C:\Users\Osama Ramadan\source\repos\problem_solving\problem_solving\obj\Debug\problem_solving.csproj.AssemblyReference.cache
+C:\Users\Osama Ramadan\source\repos\problem_solving\problem_solving\obj\Debug\problem_solving.csproj.CoreCompileInputs.cache
+C:\Users\Osama Ramadan\source\repos\problem_solving\problem_solving\obj\Debug\problem_solving.exe
+C:\Users\Osama Ramadan\source\repos\problem_solving\problem_solving\obj\Debug\problem_solving.pdb
